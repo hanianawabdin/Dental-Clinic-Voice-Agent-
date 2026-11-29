@@ -19,12 +19,12 @@ Requirement Provider: Muhammad Huzaifa, Cortex Digital Systems Pvt Ltd
 
 ## Tools We Use
 - Website: React, Vite, Tailwind CSS
--Voice: Vapi, Deepgram, ElevenLabs, Uplift AI
--AI model: GPT-4o-mini,
--Server: Python, FastAPI, SQLAlchemy, APScheduler
--Database: PostgreSQL
--Testing: pytest, Postman
--Hosting: Render or Railway, Vercel
+- Voice: Vapi, Deepgram, ElevenLabs, Uplift AI
+- AI model: GPT-4o-mini,
+- Server: Python, FastAPI, SQLAlchemy, APScheduler
+- Database: PostgreSQL
+- Testing: pytest, Postman
+- Hosting: Render or Railway, Vercel
 
 ## Team
 | Name | Roll No |
