@@ -12,5 +12,5 @@ Milestone 2 defines the Stage 1 Prototype requirements in detail—covering bili
 ## Files in This Folder
 
 * `SRS-V1.docx` — Software Requirements Specification (Version 1.0) for the Dental Clinic Voice Agent
-* `Usecase_diagram.png` — System Use Case Diagram showing actors and core use cases
+* `Usecase_diagram_v2.png` — System Use Case Diagram showing actors and core use cases
 * `README.md` — Overview of Milestone 2
