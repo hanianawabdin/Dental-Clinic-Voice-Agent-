@@ -1,6 +1,8 @@
 # Software-Engineering-Project
 # Dental Clinic Voice Agent
 
+**Live demo:** https://smile-dental-clinic.hatchable.site/
+
 ## About the Project
 Many small dental clinics still book appointments over the phone.
 The receptionist can talk to only one person at a time, and patients
@@ -45,5 +47,6 @@ Tools We Use
 ## What Is in This Repository
 - Milestone 1 - our project proposal
 - Milestone 2 - our project SRS document and use case diagram
+- Milestone 3 - our clinic website prototype (`index.html`) and live demo link
 - Meeting Minutes - meeting notes containing client's requirements as well as meeting duration
 - Requirement Provider Document (`Dental_Voice_Agent_Requirements.pdf`) - initial system requirements, architecture, DFD, ERD, and prototype build plan provided by the Requirement Provider
