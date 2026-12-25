@@ -1,11 +1,11 @@
 # Milestone 1: Project Proposal
 
-This folder contains the **Project Proposal** for the **Dental Clinic Voice Agent**, developed for **CSC-225 Software Engineering** at **Namal University, Mianwali**.
+This folder contains the **Project Proposal** for the **Dental Clinic Voice Agent**, developed for **CSC-331 Software Engineering** at **Namal University, Mianwali**.
 
 ## About This Milestone
 The proposal defines the core problem, objectives, two-stage scope (Prototype vs. Full Software), Scrum development plan, and tech stack for our English & Urdu AI voice receptionist.
 
-- **Course:** CSC-225 Software Engineering
+- **Course:** CSC-331 Software Engineering
 - **Requirement Provider:** Muhammad Huzaifa, CEO, Cortex Digital Systems Pvt Ltd
 - **Latest Version:** V 2 (Updated 30 November 2026)
 
