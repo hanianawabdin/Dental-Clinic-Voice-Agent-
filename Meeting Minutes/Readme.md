@@ -73,7 +73,7 @@ The goal of this project is to build a bilingual (**English & Urdu**, including 
   - **Interactive Prototype (Hatchable):** Approved live clickable prototype covering patient and staff flows ([smile-dental-clinic.hatchable.site](https://smile-dental-clinic.hatchable.site/#top)).
   - **Behavioral Diagrams:** Use Case Diagram, DFDs (Levels 0–2), Sequence Diagrams, and Activity Diagrams reviewed and approved.
   - **Structural Diagrams:** OOP Class Diagram (distinct from ERD) and Component Diagram reviewed and approved.
-  - **Outcome:** Formal Milestone 3 approval granted by **Mr. Muhammad Huzaifa** (CEO, Cortex Digital Systems Pvt Ltd), clearing the team to finalize the Design Report and submit Milestone 3.
+  - **Outcome:** Formal Milestone 3 approval granted by **Mr. Muhammad Huzaifa** (CEO, Cortex Digital Systems Pvt Ltd), clearing the team to submit Milestone 3.
 
 ---
 
