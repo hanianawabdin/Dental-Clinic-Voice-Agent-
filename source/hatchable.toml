@@ -1,0 +1,9 @@
+[[secret]]
+name        = "GEMINI_API_KEY"
+required    = false
+description = "Google AI Studio key. Used for the voice agent's listening and speaking."
+
+[ai]
+required = true
+providers = ["google"]
+description = "Google Gemini key for the voice agent."
