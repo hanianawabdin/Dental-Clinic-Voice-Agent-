@@ -50,4 +50,4 @@ This directory contains the finalized **Milestone 3** behavioral and structural 
 | :--- | :--- | :--- |
 | **Behavioral** | Use Case, DFDs (Levels 0–2), Sequence (×3), Activity (×3) | SRS v1.0 (`FR-01`–`FR-42`) |
 | **Structural** | OOP Class Diagram, 5-Layer UML Component Diagram | SRS Table 3.5 & Section 2.1.3 |
-| **Validation Status** | Approved (Milestone 3 Sign-Off — 25 December 2026) | [`Meeting 6.docx`](../Meeting%20Minutes/Meeting%206.docx) |
+| **Validation Status** | Approved (Milestone 3 Sign-Off — 25 December 2026) | Meeting 6 |
