@@ -38,5 +38,4 @@ This directory contains the finalized **SRS-V1 aligned paper-based prototype she
 ---
 
 ## 🔗 Related Links
-- **Validation Records:** [`Meeting 4.docx`](../Meeting%20Minutes/Meeting%204.docx) · [`Meeting 5.docx`](../Meeting%20Minutes/Meeting%205.docx)
 - **Live Interactive Prototype (Hatchable):** [https://smile-dental-clinic.hatchable.site/#top](https://smile-dental-clinic.hatchable.site/#top)
