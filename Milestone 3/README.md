@@ -14,6 +14,20 @@ This folder contains the complete Milestone 3 system design artifacts for the **
 
 ---
 
+## Demo Login Credentials (Staff Portal)
+
+Use the following credentials to access the role-based views in the interactive prototype:
+
+| Role | Username | Password |
+| :--- | :--- | :--- |
+| **Admin** | `admin` | `PDk8jNarm68e` |
+| **Receptionist** | `reception` | `uFfwRvmybqAJ` |
+| **Doctor (Dr. Sana Malik)** | `Sana` | `drsanamalik` |
+
+> *Note: These are demo credentials strictly for evaluating the Milestone 3 prototype.*
+
+---
+
 ## Folder Contents
 
 ```text
