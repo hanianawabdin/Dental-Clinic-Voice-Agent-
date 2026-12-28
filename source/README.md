@@ -2,6 +2,16 @@
 
 Live site: https://smile-dental-clinic.hatchable.site/
 
+## Demo Login Credentials (Staff Portal)
+
+| Role | Username | Password |
+| :--- | :--- | :--- |
+| **Admin** | `admin` | `PDk8jNarm68e` |
+| **Receptionist** | `reception` | `uFfwRvmybqAJ` |
+| **Doctor (Dr. Sana Malik)** | `Sana` | `drsanamalik` |
+
+> *Note: These are demo credentials for evaluating the deployed prototype.*
+
 ## Files
 - `public/index.html`: website, voice agent and staff portal
 - `api/rpc.js`: booking, staff and alert logic
