@@ -20,7 +20,7 @@ Use the following credentials to access the role-based views in the interactive 
 
 | Role | Username | Password |
 | :--- | :--- | :--- |
-| **Admin** | `admin` | `PDk8jNarm68e` |
+| **Admin** | `admin` | `admin123` |
 | **Receptionist** | `reception` | `uFfwRvmybqAJ` |
 | **Doctor (Dr. Sana Malik)** | `Sana` | `drsanamalik` |
 
