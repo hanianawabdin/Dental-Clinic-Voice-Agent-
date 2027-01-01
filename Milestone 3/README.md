@@ -33,7 +33,6 @@ Use the following credentials to access the role-based views in the interactive 
 ```text
 Milestone 3/
 ├── Design Report.pdf                    # Final Milestone 3 System Design Report (v1.0)
-├── index.html                           # Single-page interactive web prototype (Hatchable)
 ├── Design Diagrams/                     # Complete UML & DFD diagrams (12 PDFs)
 │   ├── Use Case Diagram.pdf             # 5 actors, 16 use cases (UC-01 to UC-16)
 │   ├── Class Diagram.pdf                # 11 OOP classes, 8 enumerations & relationships
@@ -53,4 +52,5 @@ Milestone 3/
 ├── Paper Based Prototype/               # RP-approved SRS-V1 paper-based wireframes
 │   ├── Patient Portal.jpg               # Sheet 1: Home, Services, Voice/Booking, Manage/FAQ
 │   └── Staff Portal.jpeg                # Sheet 2: Staff Login, Admin/Receptionist & Doctor views
-└── README.md
+└── README.md                            # Project overview & folder guide
+```
