@@ -6,7 +6,7 @@ Live site: https://smile-dental-clinic.hatchable.site/
 
 | Role | Username | Password |
 | :--- | :--- | :--- |
-| **Admin** | `admin` | `PDk8jNarm68e` |
+| **Admin** | `admin` | `admin123` |
 | **Receptionist** | `reception` | `uFfwRvmybqAJ` |
 | **Doctor (Dr. Sana Malik)** | `Sana` | `drsanamalik` |
 
