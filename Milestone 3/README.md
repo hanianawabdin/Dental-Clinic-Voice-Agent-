@@ -4,7 +4,6 @@
 **Institution:** Namal University, Mianwali — Department of Computer Science  
 **Requirement Provider:** Mr. Muhammad Huzaifa, CEO, Cortex Digital Systems Pvt Ltd  
 **Interactive Prototype (Live Demo):** https://smile-dental-clinic.hatchable.site/  
-**GitHub Repository:** https://github.com/hanianawabdin/Dental-Clinic-Voice-Agent-
 
 ---
 
